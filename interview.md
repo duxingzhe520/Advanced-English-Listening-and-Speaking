@@ -90,12 +90,6 @@ J: In a word, learn more knowledge, expend my horizons, and the most inportant, 
 
 S: Wish you a satisfying job, Jiang!
 
-- optional
-
-S: The last question: What would you say to yourself 20 years from now?
-
-J: Oh. I would say "Since you've make the choice, never give up. Don't be too anxious. I believe you can make it."
-
 ## Hobbies and Interests
 
 ### SRY answers
@@ -103,7 +97,9 @@ J: Oh. I would say "Since you've make the choice, never give up. Don't be too an
 J: Hi, Song. Oh, you're carrying a badminton bag -- where are you going?
 
 S: Oh, as you can see, I'm gonna play badminton with friends.\
-I'm training for the PKU Cup badminton tournament tomorrow.
+I'm training for the PKU Cup badminton tournament tomorrow.\
+There are lots of really good players this year, and I'm gonna give it my best shot.\
+See how far I can go!
 
 J: Wow, you are a real badminton fan! What appeals to you most when playing it?
 
@@ -123,12 +119,16 @@ And, hey, I ended up in PKU, didn't I?
 
 J: Well, speaking of the moives, what's your favourate one?
 
-S: Oh, it must be the Titanic！You jump, I jump, right?
+S: Oh, it must be the Titanic！You jump, I jump, right?\
+I have watched it for nearly 10 times!
 
 J: Oh! Really? I love this moive too! The resilience of the main charactor really leave me a deep impression.\
 So, what's the magic of this movie, to you?
 
-S: I would say it's how devoted Jack and Rose are to each other. To myself, that's exactly what love should be.
+S: I would say it's how devoted Jack and Rose are to each other.\
+You know, after Jack dies, Rose keep her promise to him and lives her life to the fullest.\
+To myself, that's exactly what love should be -- to give each other the courage to face whatever life throws at you.\
+Even after watching it almost 10 times, I still get a little teary-eyed!
 
 J: Yeah... Song, your life outside the classroom is really colourful!
 
@@ -140,9 +140,9 @@ J: Well, it's a bit embarrassing. In my free time, I usually stay in my dorm and
 
 S: Oh, computer games! I love computer games too! What types of games do you like playing?
 
-J: Independent games. Though they are not famous for exquisite graphics, but their creative gameplay and distinctive art style always appeal to me so.\
-By the way, these games even ignite my passion for make my own games.\
-Outside the classroom, I try my hand at some little games, such as Einstein Chess.
+J: Independent games. Their creative gameplay and distinctive art style always appeal to me so.\
+By the way, these games even ignite my passion for making my own games.\
+I try my hand at some little games, such as Einstein Chess.
 
 S: Wait, you make your own games? That's so cool! So, do you ever feel stressed or, I mean, anxious?
 
@@ -152,28 +152,20 @@ The gripping plot and wonderful special effects have the magic to excite me and 
 S: So why not we talk about movies first? I'm curious about which movie do you like best?
 
 J: The Shawshank Redemption，I think. At first, my English teacher recommended it in the summer vacation.\
-As soon as I finished watching, I find myself so hook on it.\
-So, I even watched several more times afterwards, and the more I watched, the more I learned from it.
+As soon as I finished watching, I find myself so hook on it, and the more I watched, the more I learned from it.
 
 S: Oh, no way! I love that movie too! All those twists and turns really kept me on the edge of my seat.\
 What drew you to it?
 
 J: Hum, I'd say the resilience of the main charactor Andy.\
-Trapped in prison and having losen all he had as a banker, he faced a so difficult dilemma.\
-But Andy never submit to the harsh reality.\
-He formed friendship with fellow inmates, fight for their due rights, and play music through the broadcaster to waken the seed of hope in everyone's heart.\
-And secretly, he kept digging a hole with his tableware and discarded the soil when laboring.\
-Nineteen years' perseveranse finally paid off -- He escape the cage at one raining night and roared for his newfound freedom.\
-This classical scene always moves me to tears. I learnt the power of resilience and persistence.
+He was trapped in prison and lost all he had as a banker, but he never give up.
+When he escape the cage at one raining night and roared for his newfound freedom, I'm always moved to tears.
 
 S: Since you have so many hobbies! How can you balance them with your studies?
 
 J: Oh, that's by no means easy. As for me, the most inportant thing is to get the priority right.\
-What should I do first, and what can be delayed.\
-There is no doubt that acadamics is onthe top of my list, I should study intently during the daytimes of weekdays.\
-And after class, I will squeeze some time to play computer games.\
-You know, it's just of equal inportance to relax our mind after a busy day.\
-And when the weekend finally comes, I will choose some wonderful movies and enjoy them with snacks.\
+Acadamics is on the top of my list with no doubt.
+And after class, I will relax our mind after a busy day.
 If there is still remaining time, I will continue the development of my new game Einstein chess.\
 I bet you will love it when it launched.
 
@@ -187,6 +179,8 @@ J: Hi, Song. It’s freezing out, but you’re wearing short sleeves? Are you go
 
 S: Oh yes! As you can see, I'm gonna play badminton with friends.\
 I'm training for the PKU Cup badminton tournament tomorrow.
+There are lots of really good players this year, and I'm gonna give it my best shot.\
+See how far I can go!
 
 J: Got it. What aspect of badminton appeals to you most?
 
@@ -196,12 +190,15 @@ You really gotta use your brain!
 
 J: Sounds so cool! what have you gained from this sports?
 
-S: Well, it has helped me get in shape of course. And more important, it has made me mentally tougher.\
+S: Well, it has helped me get in shape of course.\
+Actually, badminton is the most intense sport among all, and I really belive it.\ I'm always out of breath after a game!\
+And more important, it has made me mentally tougher.\
 You know, when it comes to crucial points in a competition, you really need nerves of steel!
 
 J: Yeah... And who is your favorite sports star? Is it Super Dan?
 
-S: Perhaps not. Actually, Zhu Ting is my favourite.
+S: Perhaps not. Actually, Do you know Zhu Ting, the captain of Chinese women's volleyball team.\
+I have watched her competitions since 10 years ago. I admire her so much.
 
 J: Wait, Zhu Ting? Are you kidding? Why do you admire her so?
 
@@ -216,39 +213,36 @@ J: No problem!
 
 ### JYZ answers
 
-S: (breathing heavily) Hello Jiang! You've out for a run too? I'm so tired now.
+S: Hello Jiang! You've out for a run too? I'm so tired now.
 
 J: Hi, Song! As you can see, I'm running too, and I enjoy it. Every night around 9:00 p.m, I will run on the playground for 10 laps.
 
 S: Are you also just trying to get those 85 kilometres over with?
 
-J: Ha, actually not. I run just because I want.\
-You know, running is one of the best ways to keep fit, strengthen our muscles and cardio function.\
-What's more, our body release much endorphins when running, which is the natural madicine for pressure and depression.
+J: Actually not. I run just because I want.\
+You know, running is one of the best ways to keep fit and relieve stress.
 
 S: Wow, I really admire you for that! Honestly, I find jogging pretty boring. Why you think it's funny?
 
-J: That's a common misunderstanding about running.\
+J: Well, that's a common misunderstanding about running.\
 Actually, I enjoy the feeling of moving forward, just like I can leave all the troubling things behind.\
-What's more, running offers much achievements and positive feedback.\
+What's more, running offers much achievements.\
 When you are on the verge of breakdown, just grit your teeth and run one more lap, and the sense of achievement will surge.\
-Oh, and when you run outside, you can even enjoy the scenery passing by. For me, a route is a journey.
 
 S: Oh, by the way, I got hurt once when running. How do you avoid getting hurt? Can you share me some tips?
 
 J: Well, it's quite inportant to prevent injury.\
 First of all, you must warm up thoroughly before you start, or your muscles may cramp.\
 What's more, choose the right route. The road need to be flat enough so that you won't fall ovor.\
-For daily exercise, playground is a good choice.\
 Last but not least, never push you too hard. Persistence is good, but it shouldn't come at a cost of health.
 
 S: Good to know! But I'm not so good at running, and I need to run those annoying 85 kilometres.\
 Got any tricks to make it a litter easier?
 
 J: When running, keep your body leaning forward to fully use your body weight.\
-And increase the step frequency and reduce the time of touch.\
+Increase the step frequency and reduce the time of touch.\
 What's more, keep a steady pace, which will make it easier to keep going.\
-But the most inportant thing is keep practicing. There is no shortcut to running.
+But the most inportant thing is keep practicing. There is no shortcut to running!
 
 S: Besides running, any sport else are you into?
 
@@ -306,35 +300,35 @@ J: Chongqing. Last vacation I went there with my parents, staying there for five
 S: Oh, Chongqing! I'm planning for a trip to Chongqing this winter! It's such a excellent city! So which place impressed you most?
 
 J: I'd say White Residence. Many martyrs have been imprisoned here,\
-and I was deeply touched by their spirit of self-sacrifice when reading their stories there.\
+and I was deeply touched by their spirit of self-sacrifice.\
 There I learnt the true meaning of patriotism.
 
 S: Got it. Well, what about the scenery you like best? Can you recommand one to me?
 
-J: Three Natural Bridges. There I saw rolling mounrains, rushing water and lush forests.\
-And what struck me most was the "Three Bridges", where three enormous natural stone bridges connecting the surrounding mountains and cliffs.\
+J: Three Natural Bridges. 
+There I saw three enormous natural stone bridges connecting the surrounding mountains and cliffs.\
 Strolling through the forests and hearing the chirps, I swept away my exhaustion and feel so close to nature.
 
 S: I‘ve heard the food in Chongqing is amazing! What was the best dish you ate there?
 
 J: The hot pot, no doubt. In ChongQing, almost anything can be added to the the hot pot.\
-My parents and I choose a famous restaurant to savour the authentic hot pot, and the spicy flavor really impressed me.\
+When I tried it myself, the spicy flavor really impressed me.\
 Though some of the dishes is so spicy to me that I kept drinking cold joice, I still enjoyed the meal so much.
 
 S: Oh, I've gotta to try it! Another topic, did anything embarrassing happen while travelling?
 
 J: Yeah... I have to admit the structure of ChongQing is so complexed that I lost my way several times.\
-This is largely because the city is built on the mountains and there's a maze of roads and buildings.\
-Is's no wonder that the city is called "8D City". What's more, the endless steps also troubled me.\
-Climbing these steps nearly drained all my energy. I felt I wasn't walking in the street, but actually climbing a mountain!
+What's more, the endless steps also troubled me.\
+Climbing these steps nearly drained all my energy. 
+I felt I wasn't walking in the street, but actually climbing a mountain!
 
 S: Haha, sounds like I'd better get in shape before I go to Chongqing! I'm curious, though.\
 Did you get a chance to live like a local?
 
-J: Of course. In ChongQing, local people live a "low-pace" life. No rush traffic, no passes-by in a hurry...\
+J: Of course. In ChongQing, local people live a "low-pace" life. \
 The local people just enjoy every moment no matter what awaits them.\
 It damned on me that maybe there's no point in racing with time.\
-When I came back, I dicided to live a more relaxed life, and that's what Chongqing taught me.
+And that's what Chongqing taught me.
 
 S: Quite a trip! Now I can't wait to go to Chongqing myself!
 
@@ -353,7 +347,7 @@ B: Yeah, almost every day. It has become a daily thing during finals.\
 I'd come down to Weiming Lake after dinner, sit here for ten minutes and watch the ducks.\
 It was the only time I'm not thinking about exams.
 
-A: Such a great environment here in Wieming Lake. So, how did you get into birdwatching?
+A: Such a great environment here in Weiming Lake. So, how did you get into birdwatching?
 
 B: Actually, it started with a lake cleanup.\
 My roommate dragged me along one Saturday, and while we were picking up trash,\
@@ -381,7 +375,7 @@ That's really the key to protecting environment.
 A: Yeah, we all have responsibilities to protect our natural environment. So, can I join you to help?
 
 B: Of course! Come along this Saturday! Just bring a pair of gloves.\
-Oh, hey, look! The bird finally made it up there! I believe we are bound to have better environment!
+Oh, hey, look! The bird finally made it up there! I believe we are bound to have a better environment!
 
 A: Definitely will! Oh, remember to send me the bird's picture! It's just so cute!
 
@@ -391,7 +385,7 @@ A: Definitely will! Oh, remember to send me the bird's picture! It's just so cut
 
 A: Hey, B! Why do you wear a mask today? You get a cold?
 
-B: Actually not. In fact, it's because of today's poor air quanlity. Air pollution has become a serious problem now.\
+B: Actually not. In fact, it's because of today's poor air quality. Air pollution has become a serious problem now.\
 Vehicle emissions and industrial activities are among the major causes.\
 I really miss those days when we could enjoy a clear blue sky and fresh air.
 
@@ -406,20 +400,20 @@ A: And traffic jams are probably what annoy me most.
 B: Yeah! The traffic in Beijing is terrible! Road space is limited, but the number of private cars just keeps rising.\
 What's worse, heavy traffic not only wastes time but also increases air pollution. Maybe we should encourage people to cycle or walk.
 
-A: True. And even after getting home, I had to bear the noice outside. They nearly drive me crazy!
+A: True. And even after getting home, I had to bear the noice outside. They nearly drive me crazy! Do you agree?
 
 B: I know what you mean. Noise pollution is often overlooked, but it can seriously affect people's daily lives.\
 The sound of traffic, construction work and crowded commercial areas can make it difficult to relax or concentrate.\
 I think cities should set stricter limits on construction hours and create more quiet residential areas.
 
-A: I couldn't agree more. And green spaces is not enough too!
+A: I couldn't agree more. And green spaces is not enough too, right?
 
 B: That's another common problem.\
 As cities become more crowded, green spaces are often sacrificed to make room for new buildings and roads.\
 But parks are not just decorations. They provide places for people to exercise, relax and get closer to nature.\
 I believe every neighborhood should have accessible public green spaces.
 
-A: So, it seems that modern cities have quite a lot of problems. What do you think makes a city truly livable?
+A: So, it seems that modern cities have quite a lot of problems. In you opinion, what makes a city truly livable?
 
 B: Well, I think a good city should put people first.\
 Clean air, clear skies, convenient transportation, quiet neighborhoods and accessible parks are all essential.\
