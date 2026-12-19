@@ -4,8 +4,6 @@
 
 J: Hi, Song. I didn’t expect to see you here at the career workshop. What's your ideal job?
 
-**（需要把它改一下，加一个开头，预设一个场景，具体怎么设计都可以）**
-
 S: Well... My ideal job is being a teacher, I think.\
 On a regular day, I just prepare for my daily lessons and company with my students.\
 Most importantly, I will have 2 long holidays a year!
@@ -39,6 +37,8 @@ J: That's it. And I hope what you've learnt in PKU can help.
 
 S: Of course!
 
+时间：2分08
+
 - optional
 
 J: One last queston : If you could talk to your future self, what would you say?
@@ -51,8 +51,6 @@ S: Oh, Jiang! You're here too! There are so many companies here. Does any of the
 
 J: Oh, hello, Song. Hum... I haven't got someone good enough.
 
-**（大概意思是，先打个招呼，然后回答有或者没有，随便解释一句就行了，不用长）**
-
 S: So, what's your ideal job?
 
 J: AI engineer.
@@ -60,14 +58,13 @@ J: AI engineer.
 S: Oh, that's a great job! Could you describe it in detail?
 
 J: Hum... To be honest, I haven't think it through. Maybe I will study machine learning, or optimize AI algorithm.\
-They hold the same appeal to me, and I'm still stuck between them. But I'm sure I will find my place in a tech company.
+I'm still stuck between them.
 
 S: Got it. What I'm curious about is that why don't you stay at PKU for theoretical research but go to the front line?
 
 J: Well, study the theory sound reasonable, but I cares more about how AI technology changes our life.\
 And if I really want to achieve something in this field, I also must dive in first.\
 What's more, I really enjoy the satisfaction of seeing the tangible progress of our AI model.\
-Hum... Maybe it will change some day, but at least I'm serious now.
 
 S: Reasonable. So, which do you prefer, to join a startup or a big company like Huawei and Tencent?
 
@@ -76,24 +73,22 @@ And startups are often enthusiastic to explore new ways that may seems impossibl
 
 S: Really? That's unexpected! But big company usually means better salary. Why do you choose startups?
 
-J: Well, while the big conpanies may offer more appealing welfare conditions, I hate thier working atmosphere to be honest.\
-Compared to strict management, I prefer a more free and flexible place where I can get inspiration and do more creative work.\
-You know, sometimes big companies are just too impatient for experiment. They won't wait until you've prove you're right.\
-But exploration is often unpredictible.\
-So, I just want to start small, working with like-minded friends, though I know it's meant to be challenging, considering the low pay and heavy workload.
+J: Well, while the big conpanies may offer more appealing welfare conditions, I hate their working atmosphere to be honest.\
+You know, sometimes big companies are just too impatient for experiment. 
+So, I just want to start small, working with like-minded friends, though I know it's meant to be challenging.
 
 S: I really admire your courage! But most people want a steady job and a steady income.\
 What made you choose a different path? And would your family be okay with that?
 
 J: Hum... It's reasonable that my family may disagree, but I will try my best to convince them.\
-And, when I make this choice, I've accept all the cost. But I won't give up.\
 I just want to achieve something new, and I hope they can contribute to the development of China's AI and the improvement of our life quality.\
 I admit the risks exist, but they are worth it.
 
 S: Wow, you're thinking ahead! I like that! So, what do you think you need to do in college to reach your goal?
 
 J: In a word, learn more knowledge, expend my horizons, and the most inportant, actively join different practical activities.\
-I believe that true understanding needs the combination of both textbook knowledge and real-life experience.
+
+S: Wish you a satisfying job, Jiang!
 
 - optional
 
@@ -106,8 +101,6 @@ J: Oh. I would say "Since you've make the choice, never give up. Don't be too an
 ### SRY answers
 
 J: Hi, Song. Oh, you're carrying a badminton bag -- where are you going?
-
-**（还是一样，这里开头太突兀了，需要预设一个场景，我觉得比较合适的是我背着羽毛球包在路上遇到你了，然后你来跟我打招呼问我准备干什么去）**
 
 S: Oh, as you can see, I'm gonna play badminton with friends.\
 I'm training for the PKU Cup badminton tournament tomorrow.
@@ -131,8 +124,6 @@ And, hey, I ended up in PKU, didn't I?
 J: Well, speaking of the moives, what's your favourate one?
 
 S: Oh, it must be the Titanic！You jump, I jump, right?
-
-**我这里把电影换成泰坦尼克号了，其实我觉得你这句词也可以不用改，但是得知道一下**
 
 J: Oh! Really? I love this moive too! The resilience of the main charactor really leave me a deep impression.\
 So, what's the magic of this movie, to you?
@@ -194,8 +185,6 @@ S: Well, I've gotta try it definitely!
 
 J: Hi, Song. It’s freezing out, but you’re wearing short sleeves? Are you going to work out?
 
-**（还是要加开头吼吼，你可以说看到我穿得这么少是要去运动吗？）**
-
 S: Oh yes! As you can see, I'm gonna play badminton with friends.\
 I'm training for the PKU Cup badminton tournament tomorrow.
 
@@ -230,8 +219,6 @@ J: No problem!
 S: (breathing heavily) Hello Jiang! You've out for a run too? I'm so tired now.
 
 J: Hi, Song! As you can see, I'm running too, and I enjoy it. Every night around 9:00 p.m, I will run on the playground for 10 laps.
-
-**（需要改一下，回答是的，我也在跑步且我喜欢跑步之类的意思，后面那句话不用变）**
 
 S: Are you also just trying to get those 85 kilometres over with?
 
