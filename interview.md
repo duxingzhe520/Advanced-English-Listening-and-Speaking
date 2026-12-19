@@ -2,7 +2,7 @@
 
 ### SRY answers
 
-J: Hi, Song. What's your ideal job?
+J: Hi, Song. I didn’t expect to see you here at the career workshop. What's your ideal job?
 
 **（需要把它改一下，加一个开头，预设一个场景，具体怎么设计都可以）**
 
@@ -49,7 +49,7 @@ S: Well, it may be don't get yourself so tired and pressured. Life is not all ab
 
 S: Oh, Jiang! You're here too! There are so many companies here. Does any of them catch your eye?
 
-J:
+J: Oh, hello, Song. Hum... I haven't got someone good enough.
 
 **（大概意思是，先打个招呼，然后回答有或者没有，随便解释一句就行了，不用长）**
 
@@ -105,7 +105,7 @@ J: Oh. I would say "Since you've make the choice, never give up. Don't be too an
 
 ### SRY answers
 
-J: Hi, Song. What's your favourate activity in your free time?
+J: Hi, Song. Oh, you're carrying a badminton bag -- where are you going?
 
 **（还是一样，这里开头太突兀了，需要预设一个场景，我觉得比较合适的是我背着羽毛球包在路上遇到你了，然后你来跟我打招呼问我准备干什么去）**
 
@@ -192,7 +192,7 @@ S: Well, I've gotta try it definitely!
 
 ### SRY answers
 
-J: Hi, Song. What's your favourate sport?
+J: Hi, Song. It’s freezing out, but you’re wearing short sleeves? Are you going to work out?
 
 **（还是要加开头吼吼，你可以说看到我穿得这么少是要去运动吗？）**
 
@@ -229,7 +229,7 @@ J: No problem!
 
 S: (breathing heavily) Hello Jiang! You've out for a run too? I'm so tired now.
 
-J: Running. Every night around 9:00 p.m, I will run on the playground for 10 laps.
+J: Hi, Song! As you can see, I'm running too, and I enjoy it. Every night around 9:00 p.m, I will run on the playground for 10 laps.
 
 **（需要改一下，回答是的，我也在跑步且我喜欢跑步之类的意思，后面那句话不用变）**
 
